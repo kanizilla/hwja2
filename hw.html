@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS DOM Example</title>
+</head>
+<body>
+
+    <h2 id="title">Original Heading</h2>
+    <button onclick="changeText()">Change Text</button>
+
+    <br><br>
+
+    <p id="styleText">This text will change style</p>
+    <button onclick="changeStyle()">Change Style</button>
+
+    <br><br>
+
+    
+    <p id="para">Old paragraph content</p>
+    <button onclick="changeContent()">Change Content</button>
+
+    <br><br>
+
+    
+    <p id="design">Change my color and size</p>
+    <button onclick="changeDesign()">Change Design</button>
+
+    <script>
+       
+        function changeText() {
+            document.getElementById("title").innerHTML = "Text Changed!";
+        }
+
+       
+        function changeStyle() {
+            let x = document.getElementById("styleText");
+            x.style.backgroundColor = "yellow";
+            x.style.color = "red";
+        }
+
+        function changeContent() {
+            document.getElementById("para").innerHTML = "New paragraph content!";
+        }
+      
+        function changeDesign() {
+            let y = document.getElementById("design");
+            y.style.color = "blue";
+            y.style.fontSize = "25px";
+        }
+    </script>
+
+</body>
+</html>
